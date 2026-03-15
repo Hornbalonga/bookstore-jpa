@@ -212,18 +212,4 @@ Este projeto é de código aberto e pode ser usado livremente para fins educacio
 
 ---
 
-## 👨‍💻 Autor
-
-**Seu Nome**  
-📧 seu-email@example.com  
-🔗 [GitHub](https://github.com/seu-usuario)
-
----
-
-## 📞 Suporte
-
-Dúvidas? Abra uma **Issue** no repositório!
-
----
-
 **Desenvolvido com ❤️ usando Spring Boot e JPA**
